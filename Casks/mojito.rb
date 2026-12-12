@@ -1,6 +1,6 @@
 cask "mojito" do
-  version "1.10.2"
-  sha256 "4d32ee257fa6540507e3736555bf9c0eee7afb2835e53482329a573e08609b7d"
+  version "1.11.0"
+  sha256 "d9252cfb01e35dbd30917f60587770bd0c37f9f19d3edba1de980813504a1b9d"
 
   url "https://github.com/wr/mojito/releases/download/v#{version}/Mojito.dmg"
   name "Mojito"
